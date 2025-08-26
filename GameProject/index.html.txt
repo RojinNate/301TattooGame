@@ -1,0 +1,16 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>301 Tattoo RPG</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <style>
+      html, body, #game { height: 100%; margin: 0; }
+      #game { display: flex; align-items: center; justify-content: center; }
+    </style>
+  </head>
+  <body>
+    <div id="game"></div>
+    <script src="js/main.js"></script>
+  </body>
+</html>

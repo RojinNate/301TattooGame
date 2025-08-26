@@ -1,0 +1,2 @@
+const root = document.getElementById('game');
+root.textContent = "Your RPG will load here!";
